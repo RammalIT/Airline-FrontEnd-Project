@@ -1,0 +1,539 @@
+@import url("https://fonts.googleapis.com/css2?family=Asset&family=Charm:wght@700&family=Poppins&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Glitch&display=swap");
+
+/*
+  poppins
+  font-family: "Poppins", serif;
+  font-weight: 700;
+  font-style: normal;
+
+
+  Asset
+  font-family: "Poppins", serif;
+  font-weight: 700;
+  font-style: normal;
+
+  charm
+  font-family: "Charm", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 30px;
+
+  .rubik-glitch-regular 
+  font-family: "Rubik Glitch", serif;
+  font-weight: 400;
+  font-style: normal;
+
+
+
+
+  It's not just a little plane, it's Delta
+We don't just do business with you, we do business for you.
+  */
+
+* {
+  margin: 0px 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.body {
+  background-color: #f4f4f4;
+  color: #f5efef;
+  font-family: "Poppins", "Rubik", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+    sans-serif;
+  font-size: 16px;
+  line-height: 1.6em;
+  margin: 0px;
+}
+
+/*  -------------------------------- NAV & SHOWCASE SECTION -------------------------------- */
+
+* {
+  margin: 0px 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+#navbar {
+  overflow: hidden;
+  background-color: #333;
+  display: flex;
+  position: fixed;
+  top: 0%;
+  width: 100%;
+  height: 58px;
+  z-index: 999;
+}
+
+.logo {
+  padding-top: 18px;
+  margin-left: 30px;
+}
+
+#navbar .container {
+  width: 80%;
+  margin: auto;
+  padding: 15px 10px;
+  overflow: hidden;
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+#contact {
+  align-self: self-end;
+}
+
+#navbar ul {
+  list-style-type: none;
+}
+#navbar li {
+  display: inline-block;
+  list-style: none;
+  font-family: "Poppins", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+#navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 20px;
+  padding: 10px;
+}
+
+#navbar .container a:hover {
+  background-color: #608bc1;
+  color: #333;
+  border-radius: 10px;
+}
+
+#showcase {
+  background-image: url("../images/plane1.jpg");
+  background-position: center;
+  min-height: 750px;
+  text-align: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#showcase h1 {
+  color: #fff;
+  padding: 30px 40px;
+  float: left;
+  padding-top: 60px;
+}
+
+#sp0 {
+  font-family: "Poppins", serif;
+  font-weight: 700;
+  font-style: normal;
+  position: relative;
+  top: 80px;
+  left: 60px;
+}
+#sp1 {
+  color: rgb(255, 255, 255);
+  font-family: "Asset", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 50px;
+  padding-top: 50px;
+  position: relative;
+  top: 150px;
+  right: 235px;
+}
+
+#sp2 {
+  font-family: "Rubik Glitch", serif;
+  font-weight: 400;
+  font-style: normal;
+  position: relative;
+  top: 200px;
+  right: 74%;
+}
+.slogan {
+  padding: 100px;
+  cursor: pointer;
+}
+
+/*  -------------------------------- SERVICE SECTION -------------------------------- */
+
+.services-cards :hover {
+  transition: 0.23s ease-in-out;
+  background-color: #608bc1;
+  color: #f4f4f4;
+}
+#services-title-style {
+  margin-bottom: 50px;
+  padding-bottom: 30px;
+  background-color: #d9eafd;
+}
+
+.main-title h3 {
+  text-align: center;
+  padding-top: 150px;
+  font-family: "Poppins", serif;
+  font-weight: 700;
+  font-size: 40px;
+  color: #608bc1;
+  opacity: 0.2;
+}
+
+.main-title h2 {
+  text-align: center;
+  font-family: "Poppins", serif;
+  text-transform: capitalize;
+  font-weight: 700;
+  font-size: 40px;
+  color: #608bc1;
+}
+
+.main-title h1 {
+  text-align: center;
+  margin-bottom: 3em;
+  font-family: "Poppins", serif;
+  font-weight: 700;
+  font-size: 40px;
+  color: #608bc1;
+  opacity: 0.2;
+}
+
+.services-cards {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 30px 100px;
+  padding-top: 0px;
+  margin-top: 0px;
+  margin-bottom: 2rem;
+}
+
+.services {
+  padding: 2.5rem;
+  text-align: center;
+  background-color: #fffefe;
+  background-clip: border-box;
+  box-shadow: 0px 4px 0px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 1.5em;
+  margin-right: 35px;
+  flex-basis: 500px;
+  height: 35vh;
+}
+
+.services h4 {
+  margin-bottom: 1rem;
+  font-size: 25px;
+}
+
+/*  -------------------------------- SUPPORT SECTION -------------------------------- */
+#support-container {
+  margin-bottom: 10rem;
+}
+.head-titles .subheader {
+  margin-bottom: 10px;
+  text-align: center;
+  font-weight: 600;
+  color: #333;
+  letter-spacing: 5px;
+  margin-top: 4rem;
+}
+
+.head-titles .main-header {
+  text-align: center;
+  color: #333;
+  font-size: 3rem;
+  line-height: 4rem;
+  margin-bottom: 1rem;
+}
+
+.head-titles .description {
+  text-align: center;
+  color: #000;
+}
+
+.plan-grid {
+  margin-top: 4rem;
+  margin-left: 4rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.plan-content .number {
+  display: inline-block;
+  padding: 5px 15px;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #f5efef;
+  border-radius: 15px;
+}
+.one {
+  background-color: #01497c;
+}
+
+.two {
+  background-color: #2c7da0;
+}
+
+.three {
+  background-color: #89c2d9;
+}
+.plan-content h4 {
+  font-family: "Poppins", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  color: #495057;
+}
+
+.plan-content p {
+  color: #6c757d;
+  margin-bottom: 2rem;
+  width: 75%;
+}
+
+.requirements {
+  margin-bottom: 2rem;
+  list-style-type: circle;
+  padding-left: 20px;
+  color: #6c757d;
+}
+
+#support-imgs {
+  position: relative;
+}
+
+#support-imgs img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 10rem;
+  box-shadow: 5px 5px 20px rgb(0, 0, 0, 0.2);
+}
+
+#support-imgs .supp-img1 {
+  max-width: 270px;
+  transform: translate(-18rem, -9rem);
+  z-index: 2;
+}
+#support-imgs .supp-img2 {
+  max-width: 230px;
+  transform: translate(-7rem, -18rem);
+  z-index: 1;
+}
+#support-imgs .supp-img3 {
+  max-width: 230px;
+  transform: translate(2rem, -9rem);
+  z-index: 0;
+}
+
+/*  -------------------------------- TRIPS SECTION -------------------------------- */
+
+#travels-container {
+  background-color: #d9eafd;
+  padding-bottom: 10rem;
+}
+
+.head-titles-2 .subheader-2 {
+  margin-bottom: 10px;
+  text-align: center;
+  font-weight: 600;
+  color: #608bc1;
+  letter-spacing: 5px;
+  padding-top: 4rem;
+}
+
+.head-titles-2 .main-header-2 {
+  text-align: center;
+  color: #608bc1;
+  font-size: 3rem;
+  line-height: 4rem;
+  margin-bottom: 1rem;
+}
+
+.head-titles-2 .description-2 {
+  text-align: center;
+  color: #608bc1;
+  margin-bottom: 5rem;
+}
+
+.Trips-cards {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 0px 100px 30px 100px;
+}
+
+.trip-card {
+  width: 350px;
+  height: 200px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  background-color: #fffefe;
+  background-size: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.125);
+  border-radius: 0.5rem;
+  transition: 0.3s ease, 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.trip-card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.3);
+}
+
+.trip-card img {
+  height: 100%;
+  width: 100%;
+}
+
+.trips-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers child elements */
+}
+
+.Trips-card-spain {
+  width: 1000px; /* Adjust as needed */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  height: 300px;
+}
+
+.trip-card.single {
+  width: 1180px;
+  height: 300px;
+}
+
+.info {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 6px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.info p {
+  display: flex;
+  justify-self: center;
+  font-family: "Poppins", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 50px;
+}
+
+.info .info-subtitle {
+  padding-top: 20px;
+  font-family: "Charm", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 25px;
+}
+
+.info:hover {
+  opacity: 1;
+  cursor: pointer;
+}
+
+.spain-content {
+  padding-top: 35px;
+}
+
+.spain-title {
+  letter-spacing: 10px;
+}
+
+/*  -------------------------------- FOOTER SECTION -------------------------------- */
+
+#footer {
+}
+
+.container-10 {
+  height: 800px;
+  background-color: #333;
+  color: #fff;
+  padding: 60px 20px;
+}
+
+.first {
+  display: flex;
+
+  justify-content: space-between;
+
+  margin: 0 auto;
+}
+
+.list {
+  flex: 1 1 200px;
+  margin: 10px;
+}
+
+.list h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.list ul li {
+  margin-bottom: 10px;
+  color: #9f9c9c;
+}
+
+.container-10 hr {
+  background-color: #9f9c9c;
+  width: 1400px;
+  margin-left: 15px;
+}
+
+.second {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+}
+
+.end {
+  padding-top: 30px;
+  text-align: center;
+}
+
+.end h3 {
+  text-shadow: 1px 1px;
+  font-family: HelveticaNeue, Helvetica Neue, Helvetica, Arial, Lucida Grande,
+    sans-serif;
+  font-size: 20px;
+  letter-spacing: 4px;
+}
+
+.end h2 {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  font-size: 30px;
+}
+
+.footers-links a {
+  text-decoration: none;
+  color: blue;
+}
+
+li :hover {
+  text-decoration: underline;
+  color: #f00707;
+}
